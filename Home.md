@@ -1,3 +1,4 @@
+### Tips for creating Arctos reports
 ## Working with Coldfusion Report Builder
 * Maximum height for the “details” section must be less than 10 inches.
 * Expand different sections to create multi-page reports where you need different content on different pages.
